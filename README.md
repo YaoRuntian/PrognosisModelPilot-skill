@@ -98,6 +98,23 @@ flowchart TB
 
 安装完成后，在后续对话中通过 `$prognosis-model-pilot` 调用。也可以在 Codex 中描述研究目标，让它判断是否使用该 skill。有关 Codex skills 的基础概念，请参阅 [OpenAI 官方说明](https://developers.openai.com/plugins/concepts/skills)。
 
+### DeepSeek Harness 中使用
+
+DeepSeek Harness 可读取相同的技能包。在本机的个人技能目录中放置完整的 `prognosis-model-pilot/` 文件夹（包含 `SKILL.md`、`references/`、`scripts/` 与 `assets/`）：
+
+```bash
+mkdir -p ~/.dsh/skills
+cp -R prognosis-model-pilot ~/.dsh/skills/
+```
+
+请在本仓库根目录运行上述命令；如果目标目录已经存在，先比较并备份已有内容，避免意外覆盖。DeepSeek Harness 使用 `$DSH_HOME` 时，对应的个人目录是 `$DSH_HOME/skills`。安装后在 Harness 对话中输入：
+
+```text
+请使用 prognosis-model-pilot skill，为肺腺癌预后模型先撰写研究方案和流程图。
+```
+
+Harness 需要启用本地 skill 文件系统提供方与 `skill` 工具；配置为仅扫描自定义目录的环境需要将技能包放入相应扫描路径。具体分析仍需要相应的数据、R 包和计算环境。
+
 ### 2. 描述你的研究任务
 
 例如，设计一个**糖原代谢 × 肺腺癌单细胞 × TCGA 转录组**的预后研究：
