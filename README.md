@@ -4,9 +4,9 @@
 
 **从研究构想到预后模型：让单细胞与转录组分析走成一条清晰、可追溯的研究路线。**
 
-一个面向肿瘤预后研究的 Codex Skill，协助制定项目方案、适配 R 分析代码、生成可视化结果并撰写实验报告。
+一个兼容 **Codex 与 DeepSeek Harness** 的肿瘤预后研究 Skill，协助制定项目方案、适配 R 分析代码、生成可视化结果并撰写实验报告。
 
-`Single-cell RNA-seq` · `Bulk RNA-seq` · `TCGA` · `Cox / LASSO` · `Visualization`
+`Codex` · `DeepSeek Harness` · `Single-cell RNA-seq` · `Bulk RNA-seq` · `TCGA` · `Cox / LASSO` · `Visualization`
 
 [核心工作流](#研究工作流) · [快速开始](#快速开始) · [输入与交付](#输入与交付) · [参考代码](#仓库内容) · [使用边界](#使用边界)
 
@@ -116,6 +116,8 @@ cp -R prognosis-model-pilot ~/.dsh/skills/
 Harness 需要启用本地 skill 文件系统提供方与 `skill` 工具；配置为仅扫描自定义目录的环境需要将技能包放入相应扫描路径。具体分析仍需要相应的数据、R 包和计算环境。
 
 ### 2. 描述你的研究任务
+
+下面以 Codex 调用格式为例；在 DeepSeek Harness 中可将首行替换为「请使用 prognosis-model-pilot skill」。
 
 例如，设计一个**糖原代谢 × 肺腺癌单细胞 × TCGA 转录组**的预后研究：
 
