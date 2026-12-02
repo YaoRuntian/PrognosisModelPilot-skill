@@ -2,7 +2,7 @@
 name: prognosis-model-pilot
 description: 为单细胞与转录组肿瘤预后研究撰写或修订项目方案、适配R分析项目，并依据真实结果撰写生信报告；默认整合关键细胞、bulk及可选通路基因集，经单因素Cox、LASSO、多因素Cox构建评分、临床列线图及下游分析。
 metadata:
-  version: "0.9.1"
+  version: "0.9.3"
   maturity: "source-informed-draft"
 ---
 
@@ -29,6 +29,8 @@ metadata:
 - 学习旧报告流程图、选择相应变体或绘制报告技术路线：读 [references/report-flowcharts.md](references/report-flowcharts.md)，其中逐图记录18幅分析流程与1幅病例纳排图；图中计划与实际执行须分别确认。
 - 生成新项目：先读 [references/new-project.md](references/new-project.md)，按其输入与交付契约推进。
 - 撰写实验报告或整理分析结果：先读 [references/report-writing.md](references/report-writing.md)；按报告类型参考 [references/report-map.md](references/report-map.md)，使用 [assets/analysis-report.template.md](assets/analysis-report.template.md) 组织正文，以 [assets/report-evidence.template.tsv](assets/report-evidence.template.tsv) 记录结果来源。
+- 选用单细胞 SCENIC/regulon/转录调控分析：读 [references/flashscenic-gpu.md](references/flashscenic-gpu.md)；按当前计算环境检查 GPU、依赖与物种资源，按需设计 flashscenic 共识和下游图表，不绑定服务器。
+- 选用 CellOracle 单细胞调控网络或计算扰动：读 [references/celloracle.md](references/celloracle.md)，检查 raw counts、细胞注释、embedding、物种匹配先验和当前计算环境，分别记录网络与扰动结果。
 - 获取 TCGA 转录组及临床信息：默认读 [references/tcga-acquisition.md](references/tcga-acquisition.md)，使用配套的 [scripts/download_tcga.R](scripts/download_tcga.R)。
 - 找对应项目、识别完整性和路线：读 [references/code-map.md](references/code-map.md)。
 - 接数据、生成新项目、载入或使用模型：读 [references/data-contracts.md](references/data-contracts.md)。

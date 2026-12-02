@@ -25,8 +25,10 @@ tmb	默认下游且突变与受检信息可用	受检清单;过滤后突变/负�
 pseudotime	默认关键细胞下游且条件可用	细胞状态/拟时序;根节点依据;动态基因统计	状态/拟时序轨迹;基因或通路动态图/热图	轨迹对象与细胞metadata	report-map project010/project001/project002/project004/project005	轨迹不是实测时间或谱系证明
 communication	默认关键细胞下游且上下文细胞可用	配体受体/通路/发送接收统计;组间差异	数量或强度网络;气泡/弦图或参考热图	通讯模型及资源版本	code-map project017/project001;report-map project010/project002/project005	保留所需其他细胞;导出基因与复合体定义分开
 metabolism	默认关键细胞下游且输入适用	细胞或患者代谢分数;组间比较与集合版本	代谢活性热图/气泡/小提琴及适用降维图	代谢评分与汇总对象	report-map project002/project004/project005	表达推断不等同实测通量
+scenic_regulon	方案选用单细胞SCENIC或转录调控	细胞×regulon活性;TF靶基因;RSS和组间统计;ID映射及运行记录	活性热图;RSS;UMAP;点图/小提琴;目标TF网络按实际选用	共识结果;参数与资源版本;可对接单细胞对象	flashscenic-gpu培训材料与适配说明	先检查当前环境GPU/资源;区分单次探索与共识;结果非因果证明
 scissor	方案选用	表型编码;细胞标签与关联统计	表型关联细胞定位;分组分布	Scissor结果与带标签细胞对象	code-map project001/project023/project024	正负标签按真实编码解释
 hdwgcna	方案选用	模块/成员/连接度;模块选择与G1表	软阈值诊断;树状/模块/关联/网络图	网络及模块对象	code-map project016/project001/project002/project023	按实际方法条件;不硬编码旧模块
+celloracle	方案选用CellOracle调控网络或计算扰动	输入和基因覆盖;细胞类型TF靶基因边;中心性;目标扰动与参数记录	网络得分/度分布;目标表达;扰动向量场;随机对照与网格诊断	Oracle/Links/拟合对象;先验与资源版本;模拟结果	CellOracle参考脚本及图型;celloracle.md	核对raw counts;按目标保存模拟;不是湿实验或因果证明
 virtual_knockout	方案选用	目标基因/细胞;响应基因全表;计算扰动参数	扰动响应排序/分布及所选功能图	网络扰动对象	code-map project002/project004/project005	上游G1与下游解释分别定位;不是湿实验
 report	write_report或full_project	结果证据;图表索引;软件版本;调整与质检	正文实际嵌入本次主结果;补充图表有定位	正式报告DOCX与PDF	report-map的project002组主报告	按document-format继承版式;不能只有Markdown
 archive	本次交付	逐文件清单;来源/修改;参数和运行记录	按报告定位独立图文件	代码及配置归档;模型对象和大文件位置索引	code-map及report-map	归档与散文件一致;不复制无关原始数据

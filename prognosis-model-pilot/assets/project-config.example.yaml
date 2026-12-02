@@ -244,6 +244,38 @@ downstream:
       enabled: true
       method: null
       gene_set_resource: null
+    # 按研究问题选用；执行前检查当前服务器 GPU、Python 和资源。
+    regulatory_network:
+      enabled: false
+      method: "flashscenic"
+      purpose: null # 机制探索或事先指定的G1来源
+      species: null
+      python_executable: null
+      device: null
+      cache_dir: null
+      n_runs: 15 # 培训方案示例，需核对安装版本和资源
+      aggregation_method: "frequency"
+      frequency_threshold: 0.5
+      min_genes_filter: 5
+      seed: null
+      gpu_preflight_status: "unresolved"
+    # CellOracle 与 flashscenic 是独立可选方法，不共享输入尺度假设。
+    celloracle:
+      enabled: false
+      purpose: null # 机制探索或预先规定的G1来源
+      species: null
+      raw_counts_layer: null
+      cell_type_column: null
+      embedding_key: null
+      prior_grn_source: null
+      prior_grn_version: null
+      python_executable: null
+      target_genes: []
+      sampling_rule: null
+      seed: null
+      network_filter_parameters: null
+      simulation_parameters: null
+      preflight_status: "unresolved"
 
 execution:
   output_root: null
